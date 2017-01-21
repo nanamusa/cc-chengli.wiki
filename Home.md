@@ -14,10 +14,16 @@ Welcome to the cc-chengli wiki!
 * function: search
 
 ### Album - Champion 
+* photo.desc
+
+-------------------------
 * P1. show (Album Title) 
 * P2. show (Album Title, Photos, Photo desc.)
 
 ### Album - Activity 
+* album.cover_id, album.tag_id
+
+-------------------------
 * P1. show (Album Title, Album Tag, Album cover)
 * P2. show (Album Title, Album Tag, Photos)
 
